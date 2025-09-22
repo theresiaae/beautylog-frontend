@@ -1,0 +1,29 @@
+body {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #fdf2f8;
+}
+
+/* Recharts Tooltip Styling */
+.recharts-tooltip-wrapper {
+  z-index: 100;
+}
+
+/* Image preview styling */
+.image-preview {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #f3e8ff;
+}
+
+/* Card hover effect */
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Button transition */
+button {
+  transition: all 0.2s ease;
+}
